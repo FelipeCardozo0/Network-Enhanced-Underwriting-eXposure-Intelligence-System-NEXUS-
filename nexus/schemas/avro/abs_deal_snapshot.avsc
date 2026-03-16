@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "ABSDealSnapshot",
+  "namespace": "nexus.schemas",
+  "doc": "US ABS deal data from SEC EDGAR Reg AB II filings",
+  "fields": [
+    {"name": "deal_id",            "type": "string"},
+    {"name": "issuer_name",        "type": "string"},
+    {"name": "issuer_cik",         "type": "string"},
+    {"name": "asset_class",        "type": "string"},
+    {"name": "tranche_count",      "type": ["null", "int"],    "default": null},
+    {"name": "total_issuance_usd", "type": ["null", "double"], "default": null},
+    {"name": "close_date",         "type": ["null", {"type": "int", "logicalType": "date"}], "default": null},
+    {"name": "pool_size_usd",      "type": ["null", "double"], "default": null},
+    {"name": "wac",                "type": ["null", "double"], "default": null},
+    {"name": "wal",                "type": ["null", "double"], "default": null},
+    {"name": "enhancement_pct",    "type": ["null", "double"], "default": null},
+    {"name": "accession_number",   "type": ["null", "string"], "default": null},
+    {"name": "source",             "type": "string"},
+    {"name": "jurisdiction",       "type": "string"},
+    {"name": "ingested_at",        "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

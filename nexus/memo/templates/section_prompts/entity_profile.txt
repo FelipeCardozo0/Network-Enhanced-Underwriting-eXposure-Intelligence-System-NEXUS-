@@ -1,0 +1,10 @@
+Write 2–3 paragraphs covering:
+1. Legal entity: full legal name, registration type (ME/EPP/SA/LTDA), CNPJ/EIN, registration date,
+   registered capital, regulatory status (ATIVA/INAPTA/etc.), and operating age
+2. Business description: sector (CNAE), primary commercial activity, geographic footprint,
+   and estimated size (ME/EPP/DEMAIS or US equivalent)
+3. Ownership and control: list the controlling parties (socios/UBOs) from the QSA data,
+   including their ownership percentages and entry dates; note any recent QSA changes
+
+Do not editorialize about whether the ownership structure is "good" or "bad" —
+present the facts and let the financial data speak. Note any ownership changes in the last 90 days.

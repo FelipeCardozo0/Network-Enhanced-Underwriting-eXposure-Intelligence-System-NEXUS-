@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "FIDCPoolSnapshot",
+  "namespace": "nexus.schemas",
+  "doc": "Monthly FIDC pool performance snapshot from CVM FUNDOS.NET",
+  "fields": [
+    {"name": "cnpj_fundo",             "type": "string"},
+    {"name": "competencia",            "type": {"type": "int", "logicalType": "date"}},
+    {"name": "pl_total",               "type": ["null", "double"], "default": null},
+    {"name": "pl_cotas_senior",        "type": ["null", "double"], "default": null},
+    {"name": "pl_cotas_subordinadas",  "type": ["null", "double"], "default": null},
+    {"name": "subordination_ratio",    "type": ["null", "double"], "default": null},
+    {"name": "carteira_valor",         "type": ["null", "double"], "default": null},
+    {"name": "inadimplencia_90d",      "type": ["null", "double"], "default": null},
+    {"name": "inadimplencia_360d",     "type": ["null", "double"], "default": null},
+    {"name": "numero_cotistas_senior", "type": ["null", "int"],    "default": null},
+    {"name": "numero_cotistas_sub",    "type": ["null", "int"],    "default": null},
+    {"name": "cota_senior_valor",      "type": ["null", "double"], "default": null},
+    {"name": "cota_subordinada_valor", "type": ["null", "double"], "default": null},
+    {"name": "taxa_adm",               "type": ["null", "double"], "default": null},
+    {"name": "retorno_senior_30d",     "type": ["null", "double"], "default": null},
+    {"name": "retorno_senior_12m",     "type": ["null", "double"], "default": null},
+    {"name": "excesso_de_spread",      "type": ["null", "double"], "default": null},
+    {"name": "source",                 "type": "string"},
+    {"name": "jurisdiction",           "type": "string"},
+    {"name": "ingested_at",            "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

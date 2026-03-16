@@ -1,0 +1,34 @@
+{
+  "type": "record",
+  "name": "EntityEvent",
+  "namespace": "nexus.schemas",
+  "doc": "Canonical entity record produced by corporate registry ingesters",
+  "fields": [
+    {"name": "nexus_entity_id",      "type": ["null", "string"],  "default": null},
+    {"name": "source_id",            "type": "string",            "doc": "CNPJ (BR) or EIN (US)"},
+    {"name": "source_id_type",       "type": {"type": "enum", "name": "SourceIdType", "symbols": ["CNPJ", "EIN", "CPF", "SSN", "OTHER"]}},
+    {"name": "legal_name",           "type": "string"},
+    {"name": "trade_name",           "type": ["null", "string"],  "default": null},
+    {"name": "industry_code",        "type": "string",            "doc": "CNAE (BR) or SIC/NAICS (US)"},
+    {"name": "industry_code_system", "type": "string"},
+    {"name": "legal_form",           "type": "string"},
+    {"name": "registration_status",  "type": "string"},
+    {"name": "registration_date",    "type": {"type": "int", "logicalType": "date"}},
+    {"name": "registered_capital",   "type": ["null", "double"],  "default": null},
+    {"name": "size_class",           "type": ["null", "string"],  "default": null},
+    {"name": "country",              "type": "string"},
+    {"name": "state",                "type": ["null", "string"],  "default": null},
+    {"name": "city",                 "type": ["null", "string"],  "default": null},
+    {"name": "controlling_parties",  "type": {"type": "array", "items": {"type": "record", "name": "ControllingParty", "fields": [
+      {"name": "party_id",           "type": "string"},
+      {"name": "party_id_type",      "type": "string"},
+      {"name": "party_name",         "type": "string"},
+      {"name": "ownership_pct",      "type": ["null", "double"], "default": null},
+      {"name": "role",               "type": "string"},
+      {"name": "entry_date",         "type": ["null", {"type": "int", "logicalType": "date"}], "default": null}
+    ]}}},
+    {"name": "source",               "type": "string"},
+    {"name": "jurisdiction",         "type": "string"},
+    {"name": "ingested_at",          "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

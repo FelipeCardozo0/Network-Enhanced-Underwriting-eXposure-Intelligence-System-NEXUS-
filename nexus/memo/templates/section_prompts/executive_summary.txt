@@ -1,0 +1,12 @@
+Write a 1–2 paragraph executive summary that immediately states:
+1. The credit decision recommendation (Approve / Decline / Refer) and the proposed structure
+   (amount, tenor, asset class, pricing — CDI spread or OAS)
+2. The single most important reason supporting the recommendation
+3. The single most important risk the credit committee should be aware of
+4. The Expected Loss estimate and what it implies about risk-adjusted return
+
+Style: Begin with the recommendation. Goldman Sachs credit memos begin with the conclusion.
+Example opening: "We recommend approval of a BRL [AMOUNT], [TENOR]-month [ASSET_CLASS] facility
+for [COMPANY] at CDI + [SPREAD]%, contingent on [key condition]."
+
+Do not summarize — give the committee what they need to decide, not a table of contents.

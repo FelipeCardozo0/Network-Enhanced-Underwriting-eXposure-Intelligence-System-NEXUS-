@@ -1,0 +1,12 @@
+Write 2–3 paragraphs for the final recommendation:
+1. State the credit decision (Approve / Approve with Conditions / Refer / Decline) and the
+   complete proposed terms: amount, tenor, asset class, pricing (recommended_spread_string),
+   and any conditions precedent.
+2. List the 2–3 most important ongoing monitoring requirements (from monitoring_triggers in context).
+   For each, state what event would trigger escalation to the credit committee.
+3. State the 2–3 key risks the committee should monitor over the life of the facility.
+
+The recommendation must be actionable: the credit committee should be able to approve or
+decline based on this section alone, without reading the full memo.
+
+Close with the risk-adjusted return at the recommended spread if available in context.

@@ -1,0 +1,13 @@
+Write 3–4 paragraphs covering the risk profile:
+1. Credit model output: State the 1-year PD estimate (with confidence interval), LGD, EAD,
+   and Expected Loss in both absolute (BRL/USD) and percentage terms. State the PD band.
+   Explain in one sentence what the top SHAP-attributed adverse factor is and its directional impact.
+2. Litigation risk: Total active cases, labor vs. tax breakdown, estimated total exposure,
+   LER (litigation exposure ratio). If has_regulatory_action is True, state this explicitly.
+   Note any acceleration in new case filings (new_cases_30d).
+3. Connected-party risk: CPRS score and band, key graph risk signals (cite the specific signals
+   from key_risk_connections), whether the UBO has any default history.
+4. Sentiment and reputation: 90-day news sentiment score, Reclame Aqui score (if applicable),
+   any notable trend.
+
+Be precise about what the model outputs vs. what is an analytical inference.

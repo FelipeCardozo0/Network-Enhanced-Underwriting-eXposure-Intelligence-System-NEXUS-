@@ -1,0 +1,12 @@
+Write 3–4 paragraphs covering the financial condition of the entity:
+1. Revenue and profitability: TTM revenue, EBITDA, EBITDA margin, YoY revenue growth trend.
+   Compare margin to sector median percentile if available.
+2. Leverage and coverage: Net Debt/EBITDA, DSCR, interest coverage ratio. Flag if DSCR < 1.25x
+   as a structural concern requiring committee attention.
+3. Liquidity: Current ratio, receivables turnover. Note the staleness of financial data
+   (data_vintage_days) — if > 180 days, explicitly state this as a data quality risk.
+4. Sector context: Where does this entity rank relative to its CNAE peers on DSCR and revenue?
+   Use the sector percentile data from context.
+
+State all figures with their periods. If financial data is unavailable, say so explicitly.
+Do not compute or derive figures not in the context.

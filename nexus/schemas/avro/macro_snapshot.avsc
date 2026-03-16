@@ -1,0 +1,15 @@
+{
+  "type": "record",
+  "name": "MacroSnapshot",
+  "namespace": "nexus.schemas",
+  "doc": "Macro-economic indicator time-series observation",
+  "fields": [
+    {"name": "series_name",  "type": "string"},
+    {"name": "series_code",  "type": ["null", "string"], "default": null},
+    {"name": "date",         "type": "string"},
+    {"name": "value",        "type": ["null", "double"], "default": null},
+    {"name": "source",       "type": "string"},
+    {"name": "jurisdiction", "type": "string"},
+    {"name": "ingested_at",  "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

@@ -1,0 +1,17 @@
+Write 2–3 paragraphs covering the proposed transaction structure:
+
+For FIDC deals:
+1. Pool and tranche structure: current subordination ratio, inadimplência 90d (current and 3-month
+   forecast), excess spread annualized. Note whether subordination is adequate relative to the
+   NEXUS pool model's recommendation.
+2. Covenant and trigger status: list any breached covenants or triggers, recommend specific
+   covenants to be included (from suggestion_covenants in context).
+3. Waterfall mechanics: how payments flow under base case vs. stress scenario.
+
+For ABS deals:
+1. Tranche structure: shadow ratings, credit enhancement per tranche, break-even CNL.
+2. Prepayment sensitivity: which tranches are most exposed to prepayment risk.
+3. Stress scenario results: which tranche is first to absorb losses and at what stress multiple.
+
+If neither FIDC nor ABS specific data is provided, focus on the general credit structure
+(collateral, tenor, amortization schedule, covenants).

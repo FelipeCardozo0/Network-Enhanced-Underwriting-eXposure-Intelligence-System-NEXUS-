@@ -1,0 +1,20 @@
+{
+  "type": "record",
+  "name": "SentimentEvent",
+  "namespace": "nexus.schemas",
+  "doc": "News and social media sentiment signal",
+  "fields": [
+    {"name": "entity_id",     "type": "string"},
+    {"name": "entity_name",   "type": "string"},
+    {"name": "source_url",    "type": ["null", "string"], "default": null},
+    {"name": "headline",      "type": ["null", "string"], "default": null},
+    {"name": "tone_score",    "type": ["null", "double"], "default": null},
+    {"name": "sentiment",     "type": "string"},
+    {"name": "article_count", "type": ["null", "int"],    "default": null},
+    {"name": "lookback_days", "type": ["null", "int"],    "default": null},
+    {"name": "published_at",  "type": ["null", "string"], "default": null},
+    {"name": "source",        "type": "string"},
+    {"name": "jurisdiction",  "type": "string"},
+    {"name": "ingested_at",   "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

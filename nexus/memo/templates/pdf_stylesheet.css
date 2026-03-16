@@ -1,0 +1,204 @@
+/* NEXUS Credit Memorandum — Institutional PDF Stylesheet */
+/* Goldman Sachs-inspired: navy, gold accents, Times New Roman body */
+
+@page {
+  size: A4;
+  margin: 2cm 2.5cm 2.5cm 2.5cm;
+  @bottom-center {
+    content: element(footer);
+    font-family: Arial, sans-serif;
+    font-size: 9pt;
+    color: #666;
+  }
+}
+
+/* Running footer */
+#footer {
+  position: running(footer);
+  font-family: Arial, sans-serif;
+  font-size: 9pt;
+  color: #666;
+  text-align: center;
+  border-top: 1px solid #ddd;
+  padding-top: 4px;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 12pt;
+  color: #1a1a1a;
+  line-height: 1.65;
+  counter-reset: page;
+}
+
+/* Header bar */
+.header {
+  background-color: #0A1628;
+  color: white;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20pt;
+  font-weight: bold;
+  color: #C9A84C;
+  margin: 0 0 4px 0;
+  letter-spacing: 0.5px;
+}
+
+.header .subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 9pt;
+  color: #aaaaaa;
+}
+
+.confidential {
+  float: right;
+  color: #C0392B;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 11pt;
+  border: 2px solid #C0392B;
+  padding: 3px 10px;
+  letter-spacing: 1px;
+}
+
+/* Cover metrics box */
+.cover-metrics {
+  background-color: #f0f4f8;
+  border-left: 4px solid #C9A84C;
+  padding: 14px 20px;
+  margin: 16px 0 24px 0;
+  page-break-inside: avoid;
+}
+
+.metric-row {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.metric {
+  flex: 1;
+  text-align: center;
+  min-width: 100px;
+}
+
+.metric-value {
+  font-family: Arial, sans-serif;
+  font-size: 20pt;
+  font-weight: bold;
+  color: #0A1628;
+  line-height: 1.2;
+}
+
+.metric-value.approve { color: #1A6B3A; }
+.metric-value.decline { color: #C0392B; }
+.metric-value.refer   { color: #B7701A; }
+
+.metric-label {
+  font-family: Arial, sans-serif;
+  font-size: 8pt;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+/* Section headings */
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14pt;
+  font-weight: bold;
+  color: #0A1628;
+  border-bottom: 1.5px solid #C9A84C;
+  padding-bottom: 4px;
+  margin-top: 28px;
+  margin-bottom: 12px;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-family: Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: bold;
+  color: #2B4A7A;
+  margin-top: 16px;
+  margin-bottom: 6px;
+}
+
+/* Body paragraphs */
+p {
+  margin: 0 0 10px 0;
+  text-align: justify;
+  orphans: 3;
+  widows: 3;
+}
+
+/* Data tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10pt;
+  margin: 12px 0;
+  page-break-inside: avoid;
+}
+
+th {
+  background-color: #0A1628;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 9pt;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+td {
+  padding: 5px 10px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+tr:nth-child(even) td {
+  background-color: #f7f9fc;
+}
+
+/* Metric highlight inline */
+.highlight {
+  color: #C9A84C;
+  font-weight: bold;
+}
+
+/* Alert/warning box */
+.alert-box {
+  background-color: #fff8e1;
+  border-left: 4px solid #F39C12;
+  padding: 10px 14px;
+  margin: 12px 0;
+  font-size: 10pt;
+}
+
+.alert-box.critical {
+  background-color: #fdecea;
+  border-left-color: #C0392B;
+}
+
+/* Disclaimer */
+.disclaimer {
+  font-size: 9pt;
+  color: #666;
+  border-top: 1px solid #ddd;
+  margin-top: 32px;
+  padding-top: 10px;
+  font-style: italic;
+}
+
+/* Page breaks */
+section {
+  page-break-inside: avoid;
+}
+
+.page-break {
+  page-break-after: always;
+}

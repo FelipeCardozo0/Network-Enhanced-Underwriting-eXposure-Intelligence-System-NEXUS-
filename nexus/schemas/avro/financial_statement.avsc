@@ -1,0 +1,21 @@
+{
+  "type": "record",
+  "name": "FinancialStatement",
+  "namespace": "nexus.schemas",
+  "doc": "Financial statement data from SEC EDGAR XBRL or CVM",
+  "fields": [
+    {"name": "entity_id",    "type": "string", "doc": "CIK (US) or CNPJ (BR)"},
+    {"name": "entity_name",  "type": "string"},
+    {"name": "concept",      "type": "string"},
+    {"name": "unit",         "type": "string"},
+    {"name": "value",        "type": ["null", "double"], "default": null},
+    {"name": "period_start", "type": ["null", "string"], "default": null},
+    {"name": "period_end",   "type": "string"},
+    {"name": "form",         "type": "string"},
+    {"name": "filed",        "type": ["null", "string"], "default": null},
+    {"name": "accession",    "type": ["null", "string"], "default": null},
+    {"name": "source",       "type": "string"},
+    {"name": "jurisdiction", "type": "string"},
+    {"name": "ingested_at",  "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

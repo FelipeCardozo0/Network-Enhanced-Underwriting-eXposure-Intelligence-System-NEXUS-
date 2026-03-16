@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "LitigationEvent",
+  "namespace": "nexus.schemas",
+  "doc": "Court litigation record from CNJ DataJud (BR) or PACER (US)",
+  "fields": [
+    {"name": "process_number",      "type": "string"},
+    {"name": "tribunal",            "type": "string"},
+    {"name": "class_code",          "type": "string"},
+    {"name": "subject_codes",       "type": {"type": "array", "items": "string"}},
+    {"name": "filing_date",         "type": ["null", {"type": "int", "logicalType": "date"}], "default": null},
+    {"name": "last_movement_date",  "type": ["null", {"type": "int", "logicalType": "date"}], "default": null},
+    {"name": "estimated_value_brl", "type": ["null", "double"], "default": null},
+    {"name": "parties",             "type": {"type": "array", "items": {"type": "record", "name": "LitigationParty", "fields": [
+      {"name": "name",     "type": "string"},
+      {"name": "cpf_cnpj", "type": "string"},
+      {"name": "type",     "type": "string"}
+    ]}}},
+    {"name": "court",               "type": "string"},
+    {"name": "status",              "type": "string"},
+    {"name": "is_labor",            "type": "boolean", "default": false},
+    {"name": "is_tax",              "type": "boolean", "default": false},
+    {"name": "is_commercial",       "type": "boolean", "default": false},
+    {"name": "source",              "type": "string"},
+    {"name": "jurisdiction",        "type": "string"},
+    {"name": "ingested_at",         "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}
