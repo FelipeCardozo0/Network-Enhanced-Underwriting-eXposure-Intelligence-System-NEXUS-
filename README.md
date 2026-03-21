@@ -1,32 +1,33 @@
 # NEXUS
 
-**Network-Enhanced Underwriting and eXposure Intelligence System**
+<p align="center">
+  <img src="https://img.shields.io/badge/NEXUS-V1.0.0-4682B4?style=for-the-badge&logo=github" alt="Version">
+  <img src="https://img.shields.io/badge/PYTHON-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/DOCKER-24.0+-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/NEO4J-5.18+-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j">
+  <img src="https://img.shields.io/badge/LICENSE-MIT-A6D92D?style=for-the-badge" alt="License">
+</p>
+
+## Network-Enhanced Underwriting and eXposure Intelligence System
+
+> **Institutional-grade credit underwriting and portfolio intelligence platform purpose-built for Brazilian FIDC and US ABS markets.**
+
+[Overview](#1-project-overview) • [Architecture](#2-architecture) • [Installation](#3-installation) • [Configuration](#4-configuration) • [Methods](#7-credit-models) • [API Reference](#10-api-reference)
 
 ---
 
-## System Requirements
+## Overview
 
-| Component | Minimum Version | Recommended Version | Notes |
-|-----------|-----------------|---------------------|-------|
-| Python | 3.11.0 | 3.12.x | Required for `asyncio.TaskGroup` |
-| Docker Engine | 24.0 | 26.0 | Required for all infrastructure services |
-| Docker Compose | 2.20 | 2.27 | V2 syntax: `docker compose` not `docker-compose` |
-| Node.js | 20.0 (LTS) | 22.x (LTS) | Required for React dashboard build |
-| npm | 9.0 | 10.x | Bundled with Node.js |
-| Git | 2.40 | 2.44 | Required for submodule initialization |
-| RAM | 16 GB | 32 GB | Neo4j requires 8 GB minimum |
-| Disk | 50 GB free | 100 GB free | Delta Lake data lake grows over time |
-| CPU | 8 cores | 16+ cores | Model training requires significant compute |
-| GPU | Optional | NVIDIA A10 or better | Accelerates LSTM training and FinBERT fine-tuning |
-| Operating System | Ubuntu 22.04 LTS | Ubuntu 24.04 LTS | macOS 14+ supported; Windows requires WSL2 |
+**NEXUS** is an institutional-grade credit underwriting and portfolio intelligence platform. It integrates over **40 real-world data sources**—including corporate registries, judicial databases (CNJ/PACER), and macroeconomic feeds—into a unified machine learning pipeline. 
 
----
+The system addresses the limitations of traditional credit analysis by providing **Regime-Aware** insights, connected-party contagion tracking via **Knowledge Graphs**, and automated **LLM-generated Credit Memoranda** that comply with both Brazil's CVM/LGPD and US CFPB regulations.
 
-## Version History
 
-| Version | Date | Author | Changes |
-|---------|------|--------|---------|
-| 1.0.0 | 2026-03-15 | F. Cardozo | Initial release: all four prompts complete |
+### Core Capabilities
+* **Originator Underwriting:** Scoring entities (CNPJ/EIN) across financial health, litigation, and operational quality.
+* **FIDC & ABS Analytics:** Monthly pool-level forecasts, waterfall simulations, and shadow rating assignments (AAA to B).
+* **Knowledge Graph (Neo4j):** Real-time mapping of beneficial ownership and risk propagation up to five degrees of separation.
+* **Explainable AI:** SHAP-attributed feature breakdowns for every credit decision to ensure regulatory transparency.
 
 ---
 
@@ -1164,26 +1165,3 @@ Items under active investigation for future releases:
 - Automated FIDC Regulamento parsing using fine-tuned document extraction models
 - Real-time CNJ event stream subscriptions (as the CNJ DataJud API matures)
 - Network effects-based originator scoring using the full NF-e supply chain graph
-
----
-
-## 18. License and Usage
-
-This software is proprietary and confidential. All rights reserved.
-
-Unauthorized copying, modification, distribution, or use of any portion of this
-codebase — in source or binary form — is strictly prohibited without explicit
-written permission from the copyright holders.
-
-For licensing inquiries: licensing@nexus.io
-
-For security disclosures: security@nexus.io
-
-For general support: support@nexus.io
-
----
-
-*NEXUS Credit Intelligence Platform — Version 1.0.0 — March 2026*
-
-*Built with Python 3.11, FastAPI, Apache Kafka, Neo4j, Apache Airflow, Feast,*
-*LightGBM, XGBoost, PyTorch, HuggingFace Transformers, SHAP, and React.*
